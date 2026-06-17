@@ -1,0 +1,30 @@
+{
+  "name": "building-materials-bot",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:bot": "node --import tsx --watch apps/bot/src/index.ts",
+    "dev:web": "npm run dev -w @arzonqurilish/web",
+    "dev:sync": "npm run dev -w @arzonqurilish/sync-worker",
+    "setup:telegram-menu": "npx tsx scripts/setup-telegram-menu.ts",
+    "tunnel:mini-app": "bash scripts/tunnel-mini-app.sh",
+    "tunnel:status": "bash scripts/tunnel-status.sh",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "db:reset": "npx supabase db reset",
+    "db:apply": "bash scripts/apply-migrations.sh",
+    "db:push": "npx supabase db push",
+    "fix:bot": "bash scripts/fix-bot.sh",
+    "stop:all": "bash scripts/stop-all.sh",
+    "start:all": "bash scripts/start-all.sh"
+  },
+  "devDependencies": {
+    "supabase": "^2.30.0",
+    "typescript": "^5.8.3"
+  }
+}

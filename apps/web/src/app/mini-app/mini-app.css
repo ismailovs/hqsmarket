@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.mini-app-shell {
+  --tg-bg: #0f0f17;
+  --tg-text: #f0f0f5;
+  --tg-hint: #8b8b9e;
+  --tg-accent: #6b5cff;
+  --tg-accent-text: #ffffff;
+  --tg-secondary: #1a1a28;
+  --tg-border: rgba(107, 92, 255, 0.35);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.mini-app-shell input,
+.mini-app-shell textarea,
+.mini-app-shell select {
+  user-select: text;
+}
+
+.menu .row {
+  display: flex;
+  gap: 10px;
+}

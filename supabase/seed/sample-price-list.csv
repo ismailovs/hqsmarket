@@ -1,0 +1,11 @@
+product_name,category,brand,unit,price,price_bulk,bulk_min_qty,stock_qty,sku
+Sement M500 50kg,sement,Akhangarancement,qop,71500,67500,50,600,SEM-M500-50
+Sement M400 50kg,sement,Qizilqumsement,qop,63000,60000,50,400,SEM-M400-50
+G'isht qizil 1 dona,gisht,,dona,1180,980,1000,80000,GSH-QIZIL
+Armatura 12mm,armatura,MetallServis,metr,27000,24500,100,350,ARM-12
+Armatura 10mm,armatura,MetallServis,metr,21500,19500,100,280,ARM-10
+Qum qurilish 1 m3,qum-shagal,,m³,345000,315000,5,40,QUM-1M3
+Bo'yoq ichki oq 15l,bo-yoq,Nippon,litr,182000,168000,10,35,BOY-OQ-15
+Plitka 60x60 krem,plitka,Kerama Marazzi,m²,93000,86000,25,180,PLT-6060-KR
+Gips Knauf 30kg,gips,Knauf,qop,41000,38000,20,90,GIPS-KNAUF-30
+Truba PPR 32mm,santexnika,Valtec,metr,11800,10200,50,220,TRB-PPR-32
