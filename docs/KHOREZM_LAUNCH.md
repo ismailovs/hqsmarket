@@ -6,7 +6,7 @@ This guide covers onboarding 10–30 real building material stores in Khorezm fo
 
 1. **Create Telegram bot** via [@BotFather](https://t.me/BotFather)
    - Bot name: `Arzon Qurilish` (or your brand)
-   - Username: e.g. `@ArzonQurilishBot`
+   - Username: `@hqsmarket`
    - Menu Button → Web App → `https://your-domain.com/mini-app`
 
 2. **Deploy Supabase (cloud)**
@@ -34,7 +34,7 @@ Assalomu alaykum! Men Arzon Qurilish loyihasidan qo'ng'iroq qilyapman.
 Bu Telegram bot orqali mijozlar sizning do'koningizdagi qurilish materiallarini qidiradi va narxlarni taqqoslaydi.
 
 Bepul ro'yxatdan o'tish — faqat narxlar ro'yxatini CSV fayl orqali yuborasiz.
-Bot: @ArzonQurilishBot
+Bot: @hqsmarket
 
 Qiziqsangiz, telefon raqamingiz va do'kon manzilingizni yuboring.
 ```

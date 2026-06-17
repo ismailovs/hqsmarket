@@ -6,6 +6,18 @@ export const STORE_STATUSES = ["pending", "approved", "rejected", "suspended"] a
 
 export const DEFAULT_REGION_CODE = "khorezm";
 
+/** Telegram bot @username (without @). Override via NEXT_PUBLIC_BOT_USERNAME. */
+export const DEFAULT_BOT_USERNAME = "hqsmarket";
+
+export function telegramBotHandle(username: string = DEFAULT_BOT_USERNAME): string {
+  const handle = username.replace(/^@/, "");
+  return `@${handle}`;
+}
+
+export function telegramBotUrl(username: string = DEFAULT_BOT_USERNAME): string {
+  return `https://t.me/${username.replace(/^@/, "")}`;
+}
+
 export const KHOREZM_CITIES = [
   { name_uz: "Urganch", name_ru: "Ургенч", lat: 41.5500, lng: 60.6333 },
   { name_uz: "Xiva", name_ru: "Хива", lat: 41.3783, lng: 60.3639 },

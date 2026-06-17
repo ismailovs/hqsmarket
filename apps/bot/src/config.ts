@@ -1,3 +1,5 @@
+import { DEFAULT_BOT_USERNAME } from "@arzonqurilish/shared";
+
 export const config = {
   botToken: required("TELEGRAM_BOT_TOKEN"),
   webhookSecret: process.env.TELEGRAM_WEBHOOK_SECRET ?? "dev-secret",
@@ -6,7 +8,7 @@ export const config = {
   supabaseUrl: required("SUPABASE_URL"),
   supabaseServiceKey: required("SUPABASE_SERVICE_ROLE_KEY"),
   webAppUrl: process.env.WEB_APP_URL ?? "http://localhost:3000",
-  botUsername: process.env.NEXT_PUBLIC_BOT_USERNAME ?? "ArzonQurilishBot",
+  botUsername: process.env.NEXT_PUBLIC_BOT_USERNAME ?? DEFAULT_BOT_USERNAME,
   superAdminTelegramIds: (process.env.SUPER_ADMIN_TELEGRAM_IDS ?? "")
     .split(",")
     .map((id) => id.trim())

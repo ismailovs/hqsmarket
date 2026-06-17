@@ -43,8 +43,8 @@ building-materials-bot/
 
 ```bash
 cd building-materials-bot
-npm install
-npm run build -w @arzonqurilish/shared
+npm ci
+npm run build
 ```
 
 ### 2. Configure environment
@@ -78,11 +78,14 @@ npm run dev:sync
 
 ### 5. Configure Telegram Bot
 
+Production bot: [@hqsmarket](https://t.me/hqsmarket)
+
 In [@BotFather](https://t.me/BotFather):
 
 1. Create bot: `/newbot` → name it (e.g. `Arzon Qurilish`)
 2. Copy token to `.env` as `TELEGRAM_BOT_TOKEN`
-3. **Mini App URL** — Telegram requires **HTTPS** (localhost will NOT work):
+3. Set `NEXT_PUBLIC_BOT_USERNAME=hqsmarket` in `.env`
+4. **Mini App URL** — Telegram requires **HTTPS** (localhost will NOT work):
 
 ```bash
 # Terminal 1 — start web + bot
